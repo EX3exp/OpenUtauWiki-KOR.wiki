@@ -1,3 +1,6 @@
+(※ 듀토리얼과는 거리가 먼 내용의 글이라 아직 번역하지 않았습니다.)
+
+<br>
 [Discussion Here](https://github.com/stakira/OpenUtau/discussions/433)
 
 This proposal describes a json-based API for SVS backends.
