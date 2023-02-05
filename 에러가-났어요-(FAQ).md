@@ -1,9 +1,16 @@
-## macOS error "This app is damaged ..."
-Truth is the OpenUtau mac build is not codesigned by Apple, which is a paid service. As a result macOS treats the app as unsafe.
+## 1. macOS에서 "This app is damaged ..." 라는 메시지가 뜹니다.
+당신의 맥북이 옾타우를 "위험한 무언가"로 판단해서 그렇습니다.<br>
+옾타우의 맥북 버전은 애플(Apple)의 인증서를 받지 못하고 빌드되었기 때문이에요.<br>(사유: 애플 인증서를 받으려면 돈이 필요함)<br> 
 
-One way to solve it is open a terminal and run `xattr -rc /Applications/OpenUtau.app`.
+**⬇️해결법은 다음과 같습니다.⬇️**
+1. 터미널을 연다.
+2. `xattr -rc /Applications/OpenUtau.app`을 입력한다.
+3. 실행한다.
 
-## Voicebank doesn't show up in OpenUtau even if it's in the Singer folder
+## 2. "Singer" 폴더에 제대로 음원을 넣었는데 OpenUtau 상에서 표시되지 않아요.
+음원 폴더에 `character.txt`가 있는지 확인해 주세요.
+<br><br>
+만일 `character.txt`에 name=
 Make sure the voicebank includes a `character.txt` file with the line "name=(voicebank's name)".
 
 ## Why is there no sound when I hit Play?
